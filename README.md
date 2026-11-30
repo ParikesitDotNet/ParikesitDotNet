@@ -1,4 +1,4 @@
-## Hi, I am Yojanna 👋
+## 👋🏼 Hello Internet! I am Yojanna Parikesit 
 
 <!--
 **ParikesitDotNet/ParikesitDotNet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
